@@ -1,0 +1,14 @@
+{
+  "name": "memorial-site",
+  "version": "1.0.0",
+  "description": "무빈소 장례를 위한 온라인 추모관 - 생전 사진/영상/이력, 추모 글 게시판, 조의금 계좌 안내",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": true
+}

@@ -1,0 +1,15 @@
+# Render Blueprint - Render 대시보드에서 New + → Blueprint 로 이 저장소를 연결하면 자동 인식됩니다.
+# (강의 5일차 "Render로 배포하기" 절차 참고)
+services:
+  - type: web
+    name: memorial-site
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      # 새 추모 글 알림 메일 (선택) - 값은 Render 화면에서 직접 입력 (sync: false)
+      - key: RESEND_API_KEY
+        sync: false
+      - key: NOTIFY_EMAIL
+        sync: false

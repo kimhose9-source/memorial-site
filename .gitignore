@@ -1,0 +1,16 @@
+# 비밀 정보 (API 키 등) - 절대 GitHub에 올리지 않습니다
+.env
+
+# Node.js 의존성
+node_modules/
+
+# 운영체제/편집기 임시 파일
+.DS_Store
+Thumbs.db
+
+# 미리보기 서버 설정 (개발용)
+.claude/
+
+# 방문자가 남긴 추모 글 (서버 실행 시 자동 생성)
+data/messages.json
+data/messages.json.tmp

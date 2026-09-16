@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>생애 - 온라인 추모관</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">✿</span>
+        <span class="brand-text">故 <strong data-deceased-name>김영수</strong> 님 추모관</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">처음으로</a>
+        <a href="#bio">소개</a>
+        <a href="#timeline">연보</a>
+        <a href="#photos">사진</a>
+        <a href="#video">영상</a>
+        <a href="index.html#guestbook">추모 글</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <a href="index.html" class="back-link">← 추모관 첫 화면으로 돌아가기</a>
+        <h1>故 <span data-deceased-name>김영수</span> 님의 생애</h1>
+        <p id="life-dates"></p>
+      </div>
+    </section>
+
+    <!-- 소개 글 -->
+    <section class="section" id="bio">
+      <div class="container">
+        <h2 class="section-title">고인을 기억하며</h2>
+        <div class="bio" id="bio-text"></div>
+      </div>
+    </section>
+
+    <!-- 연보 전체 -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <h2 class="section-title">생애 연보</h2>
+        <ol class="timeline" id="timeline-full"></ol>
+      </div>
+    </section>
+
+    <!-- 사진 전체 -->
+    <section class="section" id="photos">
+      <div class="container">
+        <h2 class="section-title">생전 사진</h2>
+        <div class="photo-grid" id="photo-grid"></div>
+      </div>
+    </section>
+
+    <!-- 영상 -->
+    <section class="section video-section" id="video">
+      <div class="container">
+        <h2 class="section-title">생전 영상</h2>
+        <div class="video-list" id="video-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>故 <span data-deceased-name>김영수</span> 님 (<span data-deceased-dates>1948 – 2026</span>) 온라인 추모관</p>
+      <p class="muted"><a href="index.html#guestbook">추모 글 남기러 가기 →</a></p>
+    </div>
+  </footer>
+
+  <!-- 사진 크게 보기 (라이트박스) -->
+  <div id="lightbox" class="modal hidden" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <button class="modal-close" id="lightbox-close" aria-label="닫기">✕</button>
+    <button class="modal-nav prev" id="lightbox-prev" aria-label="이전 사진">‹</button>
+    <figure class="modal-body">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="modal-nav next" id="lightbox-next" aria-label="다음 사진">›</button>
+  </div>
+
+  <!-- 영상 재생 -->
+  <div id="video-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="영상 재생">
+    <button class="modal-close" id="video-close" aria-label="닫기">✕</button>
+    <div class="modal-body video-body">
+      <video id="video-player" controls playsinline preload="none"></video>
+      <p class="video-fallback hidden" id="video-fallback"></p>
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="life.js"></script>
+</body>
+</html>

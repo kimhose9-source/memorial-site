@@ -4,7 +4,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   fillCommonHeader();
-  document.title = `故 ${MEMORIAL.name} 님의 생애 - 온라인 추모관`;
   document.getElementById("life-dates").textContent =
     `${formatKoreanDate(MEMORIAL.birth)} – ${formatKoreanDate(MEMORIAL.death)} · 향년 ${MEMORIAL.age}세`;
 

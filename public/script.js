@@ -76,6 +76,23 @@ async function setupGuestbook() {
   const countEl = document.getElementById("gb-count");
   const submitBtn = form.querySelector("button[type=submit]");
 
+  const writingPrompts = {
+    memory: "함께 웃었던 날이나 지금도 떠오르는 장면이 있나요? 그때의 이야기를 들려주세요.",
+    thanks: "고인에게 받았던 도움이나 오래 마음에 남은 말 한마디를 떠올려 보세요.",
+    comfort: "가족에게 전하고 싶은 안부를 적어 주세요. 짧은 한 줄도 따뜻한 위로가 됩니다.",
+  };
+  document.querySelectorAll("[data-memory-prompt]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const hint = writingPrompts[button.dataset.memoryPrompt];
+      document.querySelectorAll("[data-memory-prompt]").forEach((option) => {
+        option.setAttribute("aria-pressed", String(option === button));
+      });
+      document.getElementById("gb-prompt-hint").textContent = hint;
+      messageInput.placeholder = hint;
+      messageInput.focus();
+    });
+  });
+
   let messages = [];
   try {
     messages = await fetchMessages();

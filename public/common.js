@@ -13,10 +13,10 @@ const MEMORIAL = {
   epitaph: "언제나 조용히 곁을 지켜 주시던 분, 이제 편히 쉬소서.",
   portrait: "assets/img/portrait.svg",
   funeral: {
-    type: "무빈소 직장(直葬)",
+    type: "무빈소 · 직장례 (가족장)",
     notice:
-      "고인의 뜻에 따라 빈소를 차리지 않고 가족끼리 조용히 모십니다. " +
-      "직접 찾아오시는 대신 이곳에 추모의 마음을 남겨 주시면 가족 모두에게 큰 위로가 됩니다.",
+      "고인과 가족의 뜻에 따라 빈소를 마련하지 않고 가까운 가족끼리 조용히 모십니다. " +
+      "별도의 방문 조문은 받지 않습니다. 사진과 생애를 돌아보며 이곳에 추억과 위로를 남겨 주세요. 가족이 함께 읽겠습니다.",
     departure: "2026년 9월 17일 (목) 오전 9시",
     place: "경기 남양주 ○○추모공원 봉안당",
     placeCoords: { lat: 37.636, lon: 127.216 }, // 장지 위치 (날씨 위젯용)
@@ -52,10 +52,10 @@ const PHOTOS = [
 const VIDEOS = [
   {
     title: "가족이 기억하는 아버지의 모습",
-    desc: "가족 모임과 여행에서 남긴 영상을 모았습니다.",
+    desc: "영상은 준비 중입니다. 먼저 사진과 생애에서 고인의 이야기를 만나 보세요.",
     poster: "assets/img/video-poster.svg",
     src: "assets/video/memorial.mp4", // 이 경로에 영상 파일을 넣으면 재생됩니다
-    duration: "03:40",
+    duration: "준비 중",
   },
 ];
 
@@ -276,7 +276,7 @@ function fillCommonHeader() {
   document.querySelectorAll("[data-deceased-dates]").forEach((el) => {
     el.textContent = `${MEMORIAL.birth.slice(0, 4)} – ${MEMORIAL.death.slice(0, 4)}`;
   });
-  document.title = `故 ${MEMORIAL.name} 님 온라인 추모관`;
+  document.title = `故 ${MEMORIAL.name} 님${document.querySelector(".page-hero") ? "의 삶" : ""} | 무빈소·직장례 추모공간`;
 }
 
 // 간단한 토스트 알림
@@ -414,7 +414,7 @@ function setupVideoModal() {
   // 영상 파일이 없거나 재생할 수 없을 때 안내 문구 표시
   player.addEventListener("error", () => {
     fallback.textContent =
-      "아직 영상 파일이 준비되지 않았습니다. assets/video 폴더에 영상을 넣으면 이곳에서 재생됩니다.";
+      "아직 등록된 영상이 없습니다. 사진과 생애에서 고인의 이야기를 함께 돌아봐 주세요.";
     fallback.classList.remove("hidden");
   });
 }

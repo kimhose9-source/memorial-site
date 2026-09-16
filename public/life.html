@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>생애 - 온라인 추모관</title>
+  <title>삶의 이야기 | 무빈소·직장례 추모공간</title>
+  <meta name="description" content="무빈소·직장례 온라인 추모공간에서 고인의 사진과 생애를 함께 돌아보고 기억과 위로를 나눕니다." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -15,7 +16,7 @@
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <span class="brand-mark" aria-hidden="true">✿</span>
-        <span class="brand-text">故 <strong data-deceased-name>김영수</strong> 님 추모관</span>
+        <span class="brand-text"><small class="brand-purpose">무빈소 · 직장례 전용</small>故 <strong data-deceased-name>김영수</strong> 님 추모공간</span>
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="index.html">처음으로</a>
@@ -23,7 +24,7 @@
         <a href="#timeline">연보</a>
         <a href="#photos">사진</a>
         <a href="#video">영상</a>
-        <a href="index.html#guestbook">추모 글</a>
+        <a href="index.html#guestbook">마음 남기기</a>
       </nav>
     </div>
   </header>
@@ -32,8 +33,10 @@
     <section class="page-hero">
       <div class="container">
         <a href="index.html" class="back-link">← 추모관 첫 화면으로 돌아가기</a>
-        <h1>故 <span data-deceased-name>김영수</span> 님의 생애</h1>
+        <p class="page-purpose">무빈소 · 직장례 온라인 추모공간</p>
+        <h1>故 <span data-deceased-name>김영수</span> 님이 걸어온 시간</h1>
         <p id="life-dates"></p>
+        <p>한 사람의 삶을 천천히 돌아보고, 당신의 기억도 함께 나눠 주세요.</p>
       </div>
     </section>
 
@@ -68,12 +71,20 @@
         <div class="video-list" id="video-list"></div>
       </div>
     </section>
+    <section class="section memory-invitation">
+      <div class="container">
+        <h2>당신에게는 어떤 모습으로 남아 있나요?</h2>
+        <p>사진 한 장이 떠올리게 한 순간, 오래 마음에 남은 말을 가족에게 들려주세요.</p>
+        <a href="index.html#guestbook" class="btn btn-primary">기억과 위로 남기기</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <p>故 <span data-deceased-name>김영수</span> 님 (<span data-deceased-dates>1948 – 2026</span>) 온라인 추모관</p>
-      <p class="muted"><a href="index.html#guestbook">추모 글 남기러 가기 →</a></p>
+      <p class="footer-purpose">무빈소 · 직장례를 선택한 가족을 위한 온라인 추모공간</p>
+      <p class="muted"><a href="index.html#guestbook">기억과 위로 남기러 가기 →</a></p>
     </div>
   </footer>
 

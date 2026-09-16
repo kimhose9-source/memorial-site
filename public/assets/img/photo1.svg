@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9dfcf"/><stop offset="1" stop-color="#cdbfa5"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <path d="M300 200 L380 270 L220 270 Z" fill="#a6968a"/><rect x="240" y="270" width="120" height="90" fill="#b8a898"/><rect x="285" y="310" width="30" height="50" fill="#8f7f70"/><circle cx="440" cy="300" r="40" fill="#a9b39a"/><rect x="434" y="330" width="12" height="40" fill="#8f7f70"/>
+  <text x="300" y="425" text-anchor="middle" font-family="serif" font-size="18" fill="#6f6759">가족과 함께 · 1985</text>
+</svg>

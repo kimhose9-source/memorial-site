@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe6"/><stop offset="1" stop-color="#e2dccf"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a948a"/><stop offset="1" stop-color="#6f6a62"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect x="22" y="22" width="556" height="756" fill="none" stroke="#c9a96e" stroke-width="3"/>
+  <rect x="34" y="34" width="532" height="732" fill="none" stroke="#c9a96e" stroke-width="1" opacity="0.7"/>
+  <circle cx="300" cy="300" r="115" fill="#8e887e"/>
+  <path d="M110 700 C120 520 200 470 300 470 C400 470 480 520 490 700 Z" fill="url(#body)"/>
+  <ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(0.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(22.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(45.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(67.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(90.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(112.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(135.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(157.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(180.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(202.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(225.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(247.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(270.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(292.5 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(315.0 300 720)"/><ellipse cx="300" cy="701.3" rx="5.4" ry="18.7" fill="#c9a96e" opacity="0.9" transform="rotate(337.5 300 720)"/><circle cx="300" cy="720" r="7.5" fill="#e8d7b0"/>
+  <text x="300" y="775" text-anchor="middle" font-family="serif" font-size="16" fill="#8a8073">고인 사진 (placeholder)</text>
+</svg>

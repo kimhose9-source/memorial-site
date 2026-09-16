@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ede6da"/><stop offset="1" stop-color="#cfc0a8"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <rect x="200" y="160" width="200" height="240" fill="#f0e9dc" stroke="#c9b89a" stroke-width="4"/><circle cx="300" cy="245" r="38" fill="#a89f93"/><path d="M235 395 C240 320 270 300 300 300 C330 300 360 320 365 395 Z" fill="#a89f93"/>
+  <text x="300" y="425" text-anchor="middle" font-family="serif" font-size="18" fill="#6f6759">젊은 시절 · 1972</text>
+</svg>

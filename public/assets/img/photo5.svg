@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e6e0"/><stop offset="1" stop-color="#bcc5b6"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <circle cx="270" cy="220" r="34" fill="#a19a90"/><path d="M215 380 C220 300 250 275 270 275 C290 275 320 300 325 380 Z" fill="#a19a90"/><circle cx="345" cy="270" r="22" fill="#b5ada2"/><path d="M310 380 C312 330 330 308 345 308 C360 308 378 330 380 380 Z" fill="#b5ada2"/>
+  <text x="300" y="425" text-anchor="middle" font-family="serif" font-size="18" fill="#6f6759">손주와 함께 · 2021</text>
+</svg>
